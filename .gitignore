@@ -1,0 +1,15 @@
+.DS_Store
+**/target/
+**/build/
+.gradle/
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+**/*.log
+/tmp/
+Thumbs.db
+node_modules/
+*.DS_Store
